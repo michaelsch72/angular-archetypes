@@ -1,0 +1,9 @@
+<div class="product-card">
+  <img [src]="product.images[0]" [alt]="product.title" class="product-image" (error)="onImageError($event)">
+  <div class="product-details">
+    <span class="product-category">{{ product.category.name }}</span>
+    <h3 class="product-title">{{ product.title }}</h3>
+    <p class="product-price">${{ product.price }}</p>
+    <button class="add-to-cart-btn">Add to Cart</button>
+  </div>
+</div>

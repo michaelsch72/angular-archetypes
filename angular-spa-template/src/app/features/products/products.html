@@ -1,0 +1,16 @@
+<div class="products-container">
+  <header class="products-header">
+    <h1>Our Products</h1>
+    <p>Loaded from Platzi Fake Store API through SPA architecture flow</p>
+  </header>
+
+  @if (loading) {
+    <div class="loading-state">Loading products...</div>
+  } @else {
+    <div class="products-grid">
+      @for (product of products; track product.id) {
+        <app-product-card [product]="product"></app-product-card>
+      }
+    </div>
+  }
+</div>

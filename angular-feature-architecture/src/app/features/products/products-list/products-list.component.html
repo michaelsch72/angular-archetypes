@@ -1,0 +1,10 @@
+<div class="feature-container">
+  <h1>Feature Based Architecture</h1>
+  <p>Vertical Slice: Everything for 'Products' is inside its own feature folder.</p>
+
+  <div class="grid">
+    @for (product of products; track product.id) {
+      <app-product-card [product]="product"></app-product-card>
+    }
+  </div>
+</div>
